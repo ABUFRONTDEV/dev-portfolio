@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — web, AI va trading loyihalari</title>
+<meta name="description" content="Web ilovalar, mobil ilovalar, AI agentlar, Telegram botlar va trading tizimlari.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#0a0b0d; --card:#121317; --line:#22242b; --ink:#f2f3f5; --mute:#8d919c; --accent:#c6f36b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--ink); font:16px/1.6 Geist, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing:antialiased; }
+.wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+header.wrap { padding-top:104px; padding-bottom:56px; }
+h1 { font-size:clamp(38px, 6.4vw, 76px); line-height:1.04; letter-spacing:-.035em; font-weight:600; max-width:14ch; }
+h1 span { color:var(--mute); }
+header p { color:var(--mute); font-size:18px; max-width:52ch; margin-top:24px; }
+.filters { position:sticky; top:0; z-index:5; background:rgba(10,11,13,.85); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+.filters .wrap { display:flex; gap:8px; padding-top:14px; padding-bottom:14px; overflow-x:auto; }
+.filters button { font:inherit; font-size:14px; white-space:nowrap; background:none; color:var(--mute); border:1px solid var(--line); border-radius:99px; padding:6px 16px; cursor:pointer; }
+.filters button[aria-pressed=true] { background:var(--ink); border-color:var(--ink); color:var(--bg); }
+main { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:24px; }
+main.wrap { padding-top:40px; padding-bottom:96px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; transition:border-color .2s; }
+article:hover { border-color:#3a3d47; }
+article[hidden] { display:none; }
+.featured { grid-column:1/-1; }
+.swiper { position:relative; background:#0d0e11; }
+.track { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; aspect-ratio:16/10; }
+.track::-webkit-scrollbar { display:none; }
+.track img { flex:0 0 100%; width:100%; height:100%; object-fit:cover; object-position:top; scroll-snap-align:start; cursor:zoom-in; }
+.cap { position:absolute; left:12px; bottom:10px; font-size:13px; padding:4px 12px; border-radius:99px; background:rgba(10,11,13,.82); border:1px solid rgba(255,255,255,.12); pointer-events:none; }
+@media (max-width:820px) { .cap { top:10px; bottom:auto; } }
+.arrow { position:absolute; top:50%; translate:0 -50%; width:38px; height:38px; border-radius:50%; border:1px solid rgba(255,255,255,.16); background:rgba(10,11,13,.75); color:#fff; font-size:20px; line-height:1; cursor:pointer; opacity:0; transition:opacity .2s; }
+.prev { left:12px; } .next { right:12px; }
+.swiper:hover .arrow, .arrow:focus-visible { opacity:1; }
+@media (hover:none) { .arrow { opacity:1; } }
+.dots { position:absolute; bottom:10px; left:50%; translate:-50% 0; display:flex; gap:6px; padding:6px 8px; border-radius:99px; background:rgba(10,11,13,.7); }
+.dots button { width:6px; height:6px; border-radius:99px; border:0; background:rgba(255,255,255,.4); cursor:pointer; transition:width .2s; }
+.dots button[aria-current=true] { width:18px; background:var(--accent); }
+.body { padding:24px 26px 26px; display:flex; flex-direction:column; flex:1; gap:10px; border-top:1px solid var(--line); }
+h2 { font-size:22px; font-weight:600; letter-spacing:-.015em; display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+h2 small { font-size:12px; font-weight:400; color:var(--mute); border:1px solid var(--line); border-radius:99px; padding:1px 10px; }
+.body p { color:#b7bac3; font-size:15px; }
+.meta { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; margin-top:auto; padding-top:8px; }
+.stack { font:12px/1.9 "Geist Mono", Consolas, monospace; color:var(--mute); }
+.visit { white-space:nowrap; font-size:14px; font-weight:500; color:#0a0b0d; background:var(--accent); border-radius:99px; padding:8px 18px; text-decoration:none; }
+.visit:hover { filter:brightness(1.08); }
+.featured h2 { font-size:34px; }
+footer.wrap { border-top:1px solid var(--line); padding-top:32px; padding-bottom:56px; color:var(--mute); font-size:14px; }
+dialog { margin:auto; border:0; background:transparent; max-width:96vw; max-height:96vh; overflow:visible; }
+dialog img { display:block; max-width:94vw; max-height:90vh; border-radius:10px; }
+dialog::backdrop { background:rgba(0,0,0,.9); }
+dialog .arrow { opacity:1; position:fixed; }
+dialog .close { position:fixed; top:16px; right:16px; width:38px; height:38px; border-radius:50%; border:1px solid #333; background:#111; color:#fff; font-size:20px; cursor:pointer; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media (max-width:820px) { main { grid-template-columns:minmax(0,1fr); } header.wrap { padding-top:64px; padding-bottom:40px; } }
+@media (prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; transition:none !important; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>AI agentlar, web ilovalar <span>va trading tizimlari.</span></h1>
+  <p>G'oyadan ishlaydigan mahsulotgacha quraman: saytlar, mobil ilovalar, Telegram botlar va o'zi ishlaydigan agentlar.</p>
+</header>
+<nav class="filters" aria-label="Bo'limlar"><div class="wrap" id="filters"></div></nav>
+<main class="wrap" id="main"></main>
+<footer class="wrap" id="foot"></footer>
+
+<dialog id="zoom">
+  <img alt="">
+  <button class="close" aria-label="Yopish">×</button>
+  <button class="arrow prev" aria-label="Oldingi">‹</button>
+  <button class="arrow next" aria-label="Keyingi">›</button>
+</dialog>
+
+<script src="data.js"></script>
+<script>
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(Boolean)); return e; };
+
+const zoom = document.getElementById("zoom"), big = zoom.querySelector("img");
+let list = [], at = 0;
+const show = i => { at = (i + list.length) % list.length; big.src = list[at]; };
+zoom.querySelector(".prev").onclick = () => show(at - 1);
+zoom.querySelector(".next").onclick = () => show(at + 1);
+zoom.querySelector(".close").onclick = () => zoom.close();
+zoom.onclick = e => { if (e.target === zoom) zoom.close(); };
+zoom.onkeydown = e => { if (e.key === "ArrowLeft") show(at - 1); if (e.key === "ArrowRight") show(at + 1); };
+
+function swiper(p) {
+  const srcs = Array.from({ length: p.n }, (_, i) => `img/${p.id}-${i + 1}.jpg`);
+  const track = el("div", { className: "track" }, ...srcs.map((src, i) =>
+    el("img", { src, alt: `${p.title}, rasm ${i + 1}`, loading: "lazy", onclick: () => { list = srcs; show(i); zoom.showModal(); } })));
+  const go = i => track.scrollTo({ left: ((i + p.n) % p.n) * track.clientWidth, behavior: "smooth" });
+  const now = () => Math.round(track.scrollLeft / track.clientWidth) || 0;
+  const dots = el("div", { className: "dots" }, ...srcs.map((_, i) => el("button", { type: "button", ariaLabel: `${i + 1}-rasm`, onclick: () => go(i) })));
+  const cap = el("div", { className: "cap" });
+  const mark = () => { [...dots.children].forEach((d, i) => d.setAttribute("aria-current", i === now())); if (p.captions) cap.textContent = p.captions[now()]; };
+  track.onscroll = mark; mark();
+  if (p.n === 1) return el("div", { className: "swiper" }, track);
+  return el("div", { className: "swiper" }, track,
+    el("button", { type: "button", className: "arrow prev", textContent: "‹", ariaLabel: "Oldingi", onclick: () => go(now() - 1) }),
+    el("button", { type: "button", className: "arrow next", textContent: "›", ariaLabel: "Keyingi", onclick: () => go(now() + 1) }),
+    dots, p.captions && cap);
+}
+
+const main = document.getElementById("main");
+const cards = PROJECTS.map(p => {
+  const card = el("article", { className: p.featured ? "featured" : "" }, swiper(p),
+    el("div", { className: "body" },
+      el("h2", { textContent: p.title }, p.note && el("small", { textContent: p.note })),
+      el("p", { textContent: p.about }),
+      el("div", { className: "meta" },
+        el("div", { className: "stack", textContent: p.stack.join("  ·  ") }),
+        p.url && el("a", { className: "visit", href: p.url, target: "_blank", rel: "noopener", textContent: "Saytni ochish ↗" }))));
+  card.dataset.cat = p.cat;
+  main.append(card);
+  return card;
+});
+
+const cats = [["all", "Hammasi"], ["web", "Web va mobil"], ["ai", "AI va botlar"], ["trading", "Trading"], ["video", "Video"]];
+const bar = document.getElementById("filters");
+bar.append(...cats.map(([id, label]) => {
+  const b = el("button", { type: "button", textContent: label, onclick: () => {
+    [...bar.children].forEach(x => x.setAttribute("aria-pressed", x === b));
+    cards.forEach(c => c.hidden = id !== "all" && c.dataset.cat !== id);
+  } });
+  b.setAttribute("aria-pressed", id === "all");
+  return b;
+}));
+document.getElementById("foot").textContent = `© ${new Date().getFullYear()}`;
+</script>
+</body>
+</html>
