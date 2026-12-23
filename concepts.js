@@ -1,4 +1,4 @@
-// Konsept (namuna) loyihalar: gen.mjs yaratgan.
+// Konsept (namuna) loyihalar.
 const CONCEPTS = [
  {
   "id": "dentacare",
@@ -15,8 +15,9 @@ const CONCEPTS = [
   "captions": [
    "Bosh sahifa",
    "Xizmatlar",
-   "Bemorlar CRM"
-  ]
+   "Qabul CRM"
+  ],
+  "url": "demo/dentacare.html"
  },
  {
   "id": "uyjoy",
@@ -32,9 +33,10 @@ const CONCEPTS = [
   ],
   "captions": [
    "Bosh sahifa",
-   "E'lonlar",
-   "Agent paneli"
-  ]
+   "Kolleksiya",
+   "Bitimlar CRM"
+  ],
+  "url": "demo/uyjoy.html"
  },
  {
   "id": "oshxona",
@@ -51,8 +53,9 @@ const CONCEPTS = [
   "captions": [
    "Bosh sahifa",
    "Menyu",
-   "Buyurtmalar paneli"
-  ]
+   "Zal va oshxona paneli"
+  ],
+  "url": "demo/oshxona.html"
  },
  {
   "id": "oquvmarkaz",
@@ -70,7 +73,8 @@ const CONCEPTS = [
    "Bosh sahifa",
    "Kurslar",
    "O'quvchilar CRM"
-  ]
+  ],
+  "url": "demo/oquvmarkaz.html"
  },
  {
   "id": "avtoservis",
@@ -86,9 +90,10 @@ const CONCEPTS = [
   ],
   "captions": [
    "Bosh sahifa",
-   "Xizmatlar",
+   "Narxlar",
    "Ish buyurtmalari"
-  ]
+  ],
+  "url": "demo/avtoservis.html"
  },
  {
   "id": "mehmonxona",
@@ -105,8 +110,9 @@ const CONCEPTS = [
   "captions": [
    "Bosh sahifa",
    "Xonalar",
-   "Resepshn paneli"
-  ]
+   "Bandlik jadvali"
+  ],
+  "url": "demo/mehmonxona.html"
  },
  {
   "id": "fitzone",
@@ -122,9 +128,10 @@ const CONCEPTS = [
   ],
   "captions": [
    "Bosh sahifa",
-   "Abonementlar",
-   "A'zolar CRM"
-  ]
+   "Tariflar",
+   "A'zolar paneli"
+  ],
+  "url": "demo/fitzone.html"
  },
  {
   "id": "logistika",
@@ -139,10 +146,11 @@ const CONCEPTS = [
    "PostgreSQL"
   ],
   "captions": [
-   "Bosh sahifa",
-   "Yo'nalishlar",
-   "Reyslar paneli"
-  ]
+   "Yukni kuzatish",
+   "Reys holati",
+   "Dispetcher paneli"
+  ],
+  "url": "demo/logistika.html"
  },
  {
   "id": "gulshop",
@@ -158,9 +166,10 @@ const CONCEPTS = [
   ],
   "captions": [
    "Bosh sahifa",
-   "Guldastalar",
-   "Buyurtmalar admini"
-  ]
+   "Katalog",
+   "Yetkazishlar paneli"
+  ],
+  "url": "demo/gulshop.html"
  },
  {
   "id": "qurilish",
@@ -175,10 +184,11 @@ const CONCEPTS = [
    "PostgreSQL"
   ],
   "captions": [
-   "Bosh sahifa",
-   "Mahsulotlar",
-   "Sotuv CRM"
-  ]
+   "Kalkulyator",
+   "Katalog",
+   "Ombor va sotuv"
+  ],
+  "url": "demo/qurilish.html"
  },
  {
   "id": "ag-sales",
@@ -193,9 +203,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Lead pipeline",
+   "Shaxsiy xatlar",
+   "Haftalik natija"
   ]
  },
  {
@@ -211,9 +221,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Jonli suhbatlar",
+   "Bilim bazasi",
+   "Natijalar"
   ]
  },
  {
@@ -229,9 +239,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Top nomzodlar",
+   "Nomzod tahlili",
+   "Suhbat jadvali"
   ]
  },
  {
@@ -247,9 +257,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Kontent taqvimi",
+   "Post ko'rinishi",
+   "Reels ssenariysi"
   ]
  },
  {
@@ -265,9 +275,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Chek o'qish",
+   "Kirim-chiqim daftari",
+   "Oylik hisobot"
   ]
  },
  {
@@ -283,9 +293,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Muammoni topish",
+   "Metrikalar",
+   "Ruxsatlar"
   ]
  },
  {
@@ -301,9 +311,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Sayohat xulosasi",
+   "Kunlik marshrut",
+   "Parvoz tanlash"
   ]
  },
  {
@@ -319,9 +329,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Test",
+   "Tushuntirish",
+   "O'rganish yo'li"
   ]
  },
  {
@@ -337,9 +347,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Xavfli bandlar",
+   "Yangi tahrir",
+   "Xulosa"
   ]
  },
  {
@@ -355,9 +365,9 @@ const CONCEPTS = [
    "MCP"
   ],
   "captions": [
-   "Topshiriq va natija",
-   "Ish jarayoni",
-   "Vositalar va ruxsatlar"
+   "Jonli kuzatuv",
+   "Narx taqqoslash",
+   "Haftalik xulosa"
   ]
  },
  {
@@ -373,9 +383,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "So'nggi amallar",
-   "Oylik tahlil"
+   "Balans",
+   "Amallar",
+   "Tahlil"
   ]
  },
  {
@@ -391,9 +401,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "Bugungi ichimliklar",
-   "Haftalik natija"
+   "Bugungi suv",
+   "Qo'shish",
+   "Haftalik"
   ]
  },
  {
@@ -409,9 +419,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "Safarlar tarixi",
-   "Xarajatlar"
+   "Manzil tanlash",
+   "Tarif",
+   "Haydovchi yo'lda"
   ]
  },
  {
@@ -427,9 +437,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "Savatcha",
-   "Buyurtmalarim"
+   "Menyu",
+   "Taom",
+   "Buyurtma yo'lda"
   ]
  },
  {
@@ -445,8 +455,8 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "Mashqlar",
+   "Faollik",
+   "Mashq",
    "Progress"
   ]
  },
@@ -463,9 +473,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "Bugungi so'zlar",
-   "Natijalar"
+   "Kartochka",
+   "Dars",
+   "Reyting"
   ]
  },
  {
@@ -481,9 +491,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
+   "Qabul",
    "Dori jadvali",
-   "Ko'rsatkichlar"
+   "Tahlil natijasi"
   ]
  },
  {
@@ -499,8 +509,8 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "Vazifalar",
+   "Tadbir",
+   "Mehmonlar",
    "Byudjet"
   ]
  },
@@ -517,9 +527,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
+   "Xizmat tanlash",
    "Ustalar",
-   "Buyurtmalar"
+   "Buyurtma"
   ]
  },
  {
@@ -535,9 +545,9 @@ const CONCEPTS = [
    "Firebase"
   ],
   "captions": [
-   "Bosh ekran",
-   "Javonim",
-   "O'qish statistikasi"
+   "Javon",
+   "Mutolaa",
+   "Statistika"
   ]
  },
  {
@@ -553,9 +563,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Xizmat tanlash",
-   "Vaqt tanlash",
-   "Tasdiq"
+   "Chatda yozilish",
+   "Vaqt tanlash (Mini App)",
+   "Usta kun jadvali"
   ]
  },
  {
@@ -571,9 +581,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Katalog",
-   "Savat",
-   "Holat"
+   "Do'kon chatda",
+   "Katalog (Mini App)",
+   "Sotuvchi paneli"
   ]
  },
  {
@@ -589,8 +599,8 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "O'yin",
-   "Javob",
+   "Guruhda savol",
+   "Jonli o'yin",
    "Reyting"
   ]
  },
@@ -607,9 +617,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Yaratish",
-   "Ro'yxat",
-   "Eslatish"
+   "Oddiy gap bilan",
+   "Kalendar",
+   "Takrorlanadigan"
   ]
  },
  {
@@ -625,9 +635,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Kurs",
-   "Konvertor",
-   "Signal"
+   "Kurs so'rash",
+   "Grafik",
+   "Signallar"
   ]
  },
  {
@@ -643,9 +653,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Boshlash",
-   "Anketa",
-   "Qabul"
+   "Anketa boshlash",
+   "Forma (Mini App)",
+   "HR guruhiga karta"
   ]
  },
  {
@@ -662,8 +672,8 @@ const CONCEPTS = [
   ],
   "captions": [
    "Yangi buyurtma",
-   "Yo'lda",
-   "Hisobot"
+   "Kuryer xaritasi",
+   "Smena hisoboti"
   ]
  },
  {
@@ -679,9 +689,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Tariflar",
-   "To'lov",
-   "Dars"
+   "Tarif va to'lov",
+   "Darslar (Mini App)",
+   "Muallif statistikasi"
   ]
  },
  {
@@ -697,9 +707,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Turi",
-   "Yuborish",
-   "Holat"
+   "Murojaat yuborish",
+   "Holatni kuzatish",
+   "Mas'ul paneli"
   ]
  },
  {
@@ -715,9 +725,9 @@ const CONCEPTS = [
    "SQLite"
   ],
   "captions": [
-   "Matn",
-   "Tarjima",
-   "Ovoz"
+   "Matn yozish",
+   "Ovozli xabar",
+   "Rejimlar"
   ]
  }
 ];

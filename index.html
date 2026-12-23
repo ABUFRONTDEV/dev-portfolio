@@ -115,7 +115,7 @@ const cards = [...PROJECTS, ...CONCEPTS].map(p => {
       el("p", { textContent: p.about }),
       el("div", { className: "meta" },
         el("div", { className: "stack", textContent: p.stack.join("  ·  ") }),
-        p.url && el("a", { className: "visit", href: p.url, target: "_blank", rel: "noopener", textContent: "Saytni ochish ↗" }))));
+        p.url && el("a", { className: "visit", href: p.url, target: "_blank", rel: "noopener", textContent: p.url.startsWith("demo/") ? "Demoni ochish ↗" : "Saytni ochish ↗" }))));
   card.dataset.cat = p.cat;
   main.append(card);
   return card;
