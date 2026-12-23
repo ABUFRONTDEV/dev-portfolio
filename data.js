@@ -12,7 +12,7 @@ const PROJECTS = [
     about: "Mebel va texnika internet-do'koni: ko'p pog'onali katalog, savat va admin panel.", stack: ["Next.js", "Prisma", "Tailwind"] },
   { id: "vernier", n: 4, title: "Vernier", cat: "web",
     about: "Grafik va savdo terminali: o'z chart dvigateli, indikatorlar, screener, paper trading. Ma'lumotlar simulyatsiya.", stack: ["Next.js", "React", "TypeScript"] },
-  { id: "quran", n: 2, title: "Nur Qur'on", cat: "web",
+  { id: "quran", n: 2, title: "Nur Qur'on", cat: "app",
     about: "Qur'on ta'lim va tilovat ilovasi: alifbo, tajvid, namoz vaqtlari, AI yordamchi.", stack: ["Flutter", "Dart"] },
   { id: "erp", n: 2, title: "Teplitsa ERP", cat: "web", url: "https://orenburg.vercel.app",
     about: "Issiqxona xo'jaligi uchun boshqaruv tizimi.", stack: ["Web", "Vercel"] },
@@ -23,8 +23,6 @@ const PROJECTS = [
     about: "7-14 yoshli IT o'quvchilari uchun gamifikatsiyalangan kabinet: kurslar, vazifalar, reyting, coinlar.", stack: ["React", "TypeScript", "Vite"] },
   { id: "admin", n: 3, title: "Univibe admin panel", cat: "web", note: "Jamoaviy",
     about: "Mahsulot, ombor kirimi, kategoriya va foydalanuvchilarni boshqarish paneli.", stack: ["React", "Redux Toolkit", "Tailwind"] },
-  { id: "book", n: 4, title: "Kitob do'koni CRM", cat: "web",
-    about: "Kitoblar, foydalanuvchilar va sotuvlarni boshqarish dashboardi.", stack: ["React", "Vite", "Tailwind"] },
 
   { id: "atlas", n: 3, title: "ATLAS PC Agent", cat: "ai",
     about: "Telegramdan topshiriq olib Windows kompyuterida bajaradigan agent. Xavfli amallar tasdiq so'raydi.", stack: ["TypeScript", "Fastify", "Playwright", "C#"] },
@@ -32,12 +30,12 @@ const PROJECTS = [
     about: "Claude Code ustidagi shaxsiy agent: Telegram boshqaruvi, xotira va tasdiqlash kodi.", stack: ["Node.js", "Claude Code", "MCP"] },
   { id: "userbot", n: 3, title: "Telegram AI userbot", cat: "ai",
     about: "Bir nechta akkountda ishlaydigan assistant: tabiiy tildagi buyruqlarni bajaradi.", stack: ["Python", "MTProto", "Claude API"] },
-  { id: "anonim", n: 2, title: "Anonim xabar boti", cat: "ai",
+  { id: "anonim", n: 2, title: "Anonim xabar boti", cat: "bot",
     about: "Shaxsiy havola orqali anonim xabar qabul qilish va javob berish.", stack: ["Python", "aiogram", "SQLite", "Node.js varianti"] },
 
-  { id: "mafia", n: 3, title: "Mafia o'yin boti", cat: "ai",
+  { id: "mafia", n: 3, title: "Mafia o'yin boti", cat: "bot",
     about: "Telegram guruhlarida Mafia o'yinini o'tkazadi: rollar, tun va kun bosqichlari, ovoz berish, statistika.", stack: ["Python", "python-telegram-bot"] },
-  { id: "nazorat", n: 1, title: "Telegram nazorat boti", cat: "ai",
+  { id: "nazorat", n: 1, title: "Telegram nazorat boti", cat: "bot",
     about: "Telegram Business ulanishi orqali kelgan xabarlarni kuzatib, egasiga yetkazadi.", stack: ["Python", "Telegram Business API"] },
 
   { id: "trade", n: 4, title: "AI Trading Agent", cat: "trading", note: "Jamoaviy",
